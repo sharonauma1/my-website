@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html>
+    <title>ART GALLERY INTERIORS</title>
+
+    <style>
+        #lightbox {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.8);
+    justify-content: center;
+    align-items: center;
+
+}
+
+#lightbox img {
+    max-width: 90%;
+    max-height: 90%;
+}
+
+#lightbox .close {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    font-size: 30px;
+    color: white;
+    cursor: pointer;
+}
+
+#lightbox .prev,
+#lightbox .next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 40px;
+    color: white;
+    cursor: pointer;
+    padding: 10px;
+}
+
+#lightbox .prev {
+    left: 20px;
+}
+
+#lightbox .next {
+    right: 20px;
+}
+<div id="lightbox">
+    <span class="close" onclick="closeLightbox()">✖</span>
+    <span class="prev" onclick="changeImage(-1)">❮</span>
+    
+    <img id="lightbox-img">
+    
+    <span class="next" onclick="changeImage(1)">❯</span>
+</div>
+}
+
+        body {
+            margin: 0;
+            font-family: 'Times New Roman', sans-serif;
+            background-color: #f5f5f5;
+        }
+
+        header {
+            background-color: #230b8a;
+            color: white;
+            text-align: center;
+            padding: 40px 30px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 32px;
+            letter-spacing: 2px;
+        }
+
+        nav {
+            background-color: #bd0a0a;
+            text-align: center;
+            padding: 10px;
+        }
+
+        nav a {
+            color: white;
+            margin: 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .hero {
+            background-color: #ddd;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .hero h2 {
+            font-size: 28px;
+        }
+
+        .container {
+            padding: 30px;
+            max-width: 1000px;
+            margin: auto;
+            background-color: white;
+        }
+
+        h2 {
+            color: #333;
+        }
+
+        .services {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+
+        .service-box {
+            background-color: #f0f0f0;
+            padding: 15px;
+            border-left: 5px solid #333;
+        }
+
+        footer {
+            background-color: #1740c7;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+        .gallery {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+</style>
+    </style>
+   
+
+</head>
+<body>
+
+<header id="home">
+    <h1>ART GALLERY INTERIORS</h1>
+    <p>Creative Interior Design & Furniture Solutions</p>
+</header>
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+
+<div class="hero">
+    <h2>Transforming Spaces into Beautiful Homes</h2>
+    <p>Modern, stylish, and functional interiors tailored to your taste</p>
+</div>
+
+<div class="container">
+
+    <h2 id="about">About Us</h2>
+    <p>
+        ART GALLERY INTERIORS is a creative interior design and furniture company dedicated to transforming spaces into beautiful, functional homes. 
+        We provide complete interior solutions, handling every detail from ceilings to wooden floors with precision and style.
+    </p>
+
+    <h2 id="services">Our Services</h2>
+
+    <div class="services">
+        <div class="service-box">TV Wall Units</div>
+        <div class="service-box">Kitchen Cabinets</div>
+        <div class="service-box">Wardrobes</div>
+        <div class="service-box">Custom Furniture</div>
+        <div class="service-box">Wooden Staircases</div>
+        <div class="service-box">Wall Finishes & Carpeting</div>
+    </div>
+
+    <h2>Why Choose Us</h2>
+    <p>
+        We use high-quality materials such as wood and MDF to create interiors that are modern, durable, and elegant. 
+        Whether you're building a new home or upgrading your space, we deliver designs tailored to your vision.
+    </p>
+
+</div>
+<h2>Our Work</h2>
+
+<div class="gallery">
+    <a href="images/living-room/living-room14.jpg.jpg">
+    <img src="images/living-room/living-room14.jpg.jpg" alt="Living Room Design">
+     </a>
+    <a href="images/living-room/living-room15.jpg.jpg">
+    <img src="images/living-room/living-room15.jpg.jpg" alt="Living Room Design">
+     </a>
+     <a href="images/living-room/living-room16.jpg.jpg">
+    <img src="images/living-room/living-room16.jpg.jpg" alt="Living Room Design">
+        </a>
+        <a href="images/living-room/living-room17.jpg.jpg"> 
+    <img src="images/living-room/living-room17.jpg.jpg" alt="Living Room Design">
+        </a>
+        <a href="images/living-room/living-room18.jpg.jpg">
+    <img src="images/living-room/living-room18.jpg.jpg" alt="Living Room Design">
+        </a>
+         <a href="images/living-room/living-room19.jpg.jpg">
+    <img src="images/living-room/living-room19.jpg.jpg" alt="Living Room Design">
+        </a>
+        <a href="images/living-room/living-room20.jpg.jpg">
+    <img src="images/living-room/living-room20.jpg.jpg" alt="Living Room Design">
+        </a>
+         <a href="images/living-room/living-room21.jpg.jpg"> 
+    <img src="images/living-room/living-room21.jpg.jpg" alt="Living Room Design">
+        </a>
+        <a href="images/living-room/living-room22.jpg.jpg">
+    <img src="images/living-room/living-room22.jpg.jpg" alt="Living Room Design">
+        </a>
+         <a href="images/living-room/living-room23.jpg.jpg"> 
+    <img src="images/living-room/living-room23.jpg.jpg" alt="Living Room Design">
+        </a>
+         <a href="images/living-room/living-room24.jpg.jpg"> 
+    <img src="images/living-room/living-room24.jpg.jpg" alt="Living Room Design">
+        </a> 
+        <a href="images/kitchen/kitchen21.jpg.jpg">>       
+    <img src="images/kitchen/kitchen21.jpg.jpg" alt="Kitchen Design">
+        </a>
+         <a href="images/kitchen/kitchen22.jpg.jpg"> 
+    <img src="images/kitchen/kitchen22.jpg.jpg" alt="Kitchen Design">
+        </a>
+         <a href="images/kitchen/kitchen23.jpg.jpg">
+    <img src="images/kitchen/kitchen23.jpg.jpg" alt="Kitchen Design">
+        </a>
+         <a href="images/kitchen/kitchen24.jpg.jpg"> 
+    <img src="images/kitchen/kitchen24.jpg.jpg" alt="Kitchen Design">
+        </a>
+         <a href="images/kitchen/kitchen25.jpg.jpg"> 
+    <img src="images/kitchen/kitchen25.jpg.jpg" alt="Kitchen Design">
+        </a>
+         <a href="images/kitchen/kitchen26.jpg.jpg">
+    <img src="images/kitchen/kitchen26.jpg.jpg" alt="Kitchen Design">
+        </a>
+         <a href="images/kitchen/kitchen27.jpg.jpg">
+    <img src="images/kitchen/kitchen27.jpg.jpg" alt="Kitchen Design">
+        </a>    
+            <a href="images/kitchen/kitchen28.jpg.jpg">
+    <img src="images/kitchen/kitchen28.jpg.jpg" alt="Kitchen Design">
+        </a>
+        <a href="images/tv-wall/tv-wall1.jpg.jpg">
+    <img src="images/tv-wall/tv-wall1.jpg.jpg" alt="TV Wall Unit">
+        </a>
+         <a href="images/tv-wall/tv-wall2.jpg.jpg">  
+    <img src="images/tv-wall/tv-wall2.jpg.jpg" alt="TV Wall Unit">
+        </a>
+         <a href="images/tv-wall/tv-wall3.jpg.jpg">
+    <img src="images/tv-wall/tv-wall3.jpg.jpg" alt="TV Wall Unit">
+        </a>
+         <a href="images/tv-wall/tv-wall4.jpg.jpg">  
+    <img src="images/tv-wall/tv-wall4.jpg.jpg" alt="TV Wall Unit">
+        </a>
+         <a href="images/tv-wall/tv-wall5.jpg.jpg">
+    <img src="images/tv-wall/tv-wall5.jpg.jpg" alt="TV Wall Unit">
+        </a>
+         <a href="images/tv-wall/tv-wall6.jpg.jpg">
+    <img src="images/tv-wall/tv-wall6.jpg.jpg" alt="TV Wall Unit">
+        </a>
+         <a href="images/tv-wall/tv-wall7.jpg.jpg">
+    <img src="images/tv-wall/tv-wall7.jpg.jpg" alt="TV Wall Unit">
+        </a>
+         <a href="images/tv-wall/tv-wall8.jpg.jpg">
+    <img src="images/tv-wall/tv-wall8.jpg.jpg" alt="TV Wall Unit">
+        </a>
+         <a href="images/tv-wall/tv-wall9.jpg.jpg">
+    <img src="images/tv-wall/tv-wall9.jpg.jpg" alt="TV Wall Unit">
+        </a>
+         <a href="images/tv-wall/tv-wall10.jpg.jpg"> 
+    <img src="images/tv-wall/tv-wall10.jpg.jpg" alt="TV Wall Unit">
+        </a>
+        <a href="images/wardrobe/wardrobe1.jpg.jpg">
+    <img src="images/wardrobe/wardrobe1.jpg.jpg" alt="Wardrobe Design">
+        </a>
+         <a href="images/wardrobe/wardrobe2.jpg.jpg">
+    <img src="images/wardrobe/wardrobe2.jpg.jpg" alt="Wardrobe Design">
+        </a>
+         <a href="images/wardrobe/wardrobe3.jpg.jpg">
+    <img src="images/wardrobe/wardrobe3.jpg.jpg" alt="Wardrobe Design">
+        </a>
+         <a href="images/wardrobe/wardrobe4.jpg.jpg">
+    <img src="images/wardrobe/wardrobe4.jpg.jpg" alt="Wardrobe Design">
+        </a>
+         <a href="images/wardrobe/wardrobe5.jpg.jpg">
+    <img src="images/wardrobe/wardrobe5.jpg.jpg" alt="Wardrobe Design">
+        </a>
+</div>
+<footer id="contact">
+        <p>Call / WhatsApp: 0740 569 459</p>
+</footer>
+
+<div id="lightbox" onclick="closeLightbox()">
+    <img id="lightbox-img">
+</div>
+
+<script>
+    const lightbox = document.getElementById("lightbox");
+    const lightboxImg = document.getElementById("lightbox-img");
+
+    document.querySelectorAll(".gallery a").forEach(link => {
+        link.addEventListener("click", function(e) {
+            e.preventDefault();
+            lightbox.style.display = "block";
+            lightboxImg.src = this.href;
+        });
+    });
+
+    function closeLightbox() {
+        lightbox.style.display = "none";
+    }
+</script>
+
+<!-- ✅ WHATSAPP BUTTON GOES HERE -->
+<a href="https://wa.me/254740569459" target="_blank" 
+style="position:fixed;bottom:20px;right:20px;background:green;color:white;padding:12px 15px;border-radius:50px;text-decoration:none;">
+💬 WhatsApp Us
+</a>
+
+</body>
+</html>
+    
+       
+
+
